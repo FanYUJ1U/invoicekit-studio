@@ -1,0 +1,29 @@
+{
+  "name": "invoicekit-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "build:offline-demo": "vite build --config vite.offline.config.ts",
+    "build:offline-pro": "vite build --config vite.offline.config.ts --mode offline-pro"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.8.1",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vitest": "^3.0.7"
+  }
+}
